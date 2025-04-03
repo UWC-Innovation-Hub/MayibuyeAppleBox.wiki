@@ -1,0 +1,141 @@
+UNBOXING MAYIBUYE: Access to Digital Heritage Project Brief
+Project Overview
+The UWC Innovation Hub (UIH) will develop four themed interactive Apple Box experiences using the JIGSPACE platform to digitally preserve and present historical artifacts and documents from Robben Island prisoners. This initiative is part of the broader Unboxing Mayibuye: Access to Digital Heritage Project.
+
+Project Objectives
+- Create themed interactive digital experiences of historical Apple Box Archives
+- Present curated narratives around specific aspects of prisoner life
+- Enable accessible web-based exploration of historical materials
+- Preserve and contextualize key artifacts within thematic frameworks
+
+Project Scope
+Deliverables
+Four themed interactive Apple Box experiences:
+   - Soccer Theme Box
+   - Education (Formal and Informal) Theme Box
+   - Music and Culture Theme Box
+   - Summer Games Theme Box
+   * themes subject to Ex-Political Prisoners' approval
+
+Content Structure
+Each themed box will feature:
+- 6-10 carefully selected artifacts
+- Narrative-driven storytelling approach
+- Historical photographs and printed artwork where applicable
+- Audio narratives providing historical context
+- Interactive 3D model of authentic apple box with hotspots
+
+ 
+Content Elements
+- Primary artifacts (physical objects, documents)
+- Supporting visual materials (photographs, artwork)
+- Contextual narrative content
+- Audio commentary and historical context
+- Interactive navigation elements
+
+Technical Specifications
+- Web browser accessibility
+- Cloud-based delivery system
+- Embeddable iframe implementation
+- Self-guided user interface
+- Mobile-responsive design
+
+Team Assigned
+NAME	ROLE
+Laurent de Laroche Souvestre	Art Direction, Project Lead
+Robyn Loubser	Project Management and Secondary Point of Contact for the Hub
+Zikhona Mbali	Primary Point of Contact for the Hub
+Stephen Wessel	Photogrammetry and 3D Data Capture
+Storm Ismail	Jigspace Content Creator
+Thomas Abongile Mlanjeni	Jigspace Content Creator | Quality Assurance
+Christiaaan Cupido	Jigspace Content Creator | Graphic Design
+Alithemba Makongwana	Jigspace Content Creator | Audio Engineer
+
+
+ 
+Timeline
+Phase 1: February 2025
+- Research and archive selection workshop (Today)
+- Initial 3D scanning of artifacts (Next week)
+- Development of first 2 themed boxes
+
+Phase 2: March 2025
+- Development of remaining 2 themed boxes
+- Content optimization and integration
+- Continued 3D scanning of artifacts
+
+
+Phase 3: April 2025
+- Final development and optimization
+- Content integration completion
+- Link distribution to Mayibuye
+- Documentation handover
+
+Project Team & Responsibilities
+
+UWC Innovation Hub Team
+Project Lead:
+- Laurent de Laroche Souvestre
+  - Role: Technical Director
+  - Contact: ldelaroche-souvestre@uwc.ac.za
+
+Project Oversight:
+- Robyn Loubser
+  - Role: Operations and Project Manager
+  - Contact: rloubser@uwca.ac.za
+
+Project Point of Contact (POC)
+- Robyn Loubser & Zikhona Mbali
+  - Role: Client and Hub Contact
+
+Development Team
+- 3D Scanning Specialist
+- Content Developers
+- UI/UX Designer
+- Quality Assurance
+
+ 
+UWC-RIM Mayibuye Archives Team
+[TBC]
+- Archive Curator
+- Content Specialist
+- Historical Research Lead
+
+Stakeholders
+- Association of Ex-Political Prisoners (AEPP) representatives
+- UWC-RIM Mayibuye Archives management
+
+Quality Assurance
+- Regular stakeholder reviews
+- Content accuracy verification
+- Technical performance testing
+- Accessibility compliance checking
+
+Intellectual Property
+All content will remain the intellectual property of Mayibuye/RIM.
+
+Risk Management
+- Content preservation backup protocols
+- Regular progress monitoring
+- Stakeholder communication plan
+- Technical contingency measures
+
+Content Review Process
+- Initial theme approval by Ex-Political Prisoners
+- Artifact selection validation
+- Narrative content review
+- Final experience approval
+Prototype Examples
+ 
+Interactive document exploration prototype showcasing prison correspondence and forms
+  
+3D model of authentic apple box used by prisoners, featuring interactive hotspots revealing hidden contents
+
+These prototypes demonstrate our vision for preserving and presenting the Apple Box Archives through immersive digital experiences, making historical materials accessible to future generations while maintaining their historical significance.
+
+ 
+Conclusion
+The UNBOXING MAYIBUYE project will transform the historical Apple Box Archives into accessible digital experiences through innovative JIGSPACE technology. 
+Laurent de Laroche Souvestre
+ldelaroche-souvestre@uwc.ac.za
+
